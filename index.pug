@@ -1,0 +1,61 @@
+doctype html 
+html 
+  head  
+    link(rel="stylesheet", href="/style.css")
+  body 
+   nav#navbar
+      
+    ul
+
+      div#logo
+          img(src="/nda.png", alt="") 
+          | NDA      
+      li #[a(href = "/") Home]
+      li #[a(href = "/") About] 
+      li #[a(href = "/") Sevices] 
+      li #[a(href = "/") Class Info]
+      li #[a(href = "/") Contact Us]
+
+   section#introsection 
+      div.set  Welcome to the Arena!! 
+      div.small Reload your potential..
+   section#spondsorsection 
+      div.luck Our Misson
+      div.card
+
+          div.card-img
+              img(src="/d2.png", alt="")
+          div.card-content
+              p "Move, Express, Inspire"
+
+      div.card
+
+          div.card-img
+              img(src="/n2.png", alt="")
+          div.card-content
+              p "Where Passion Meets Precision"
+              
+          
+      div.card 
+          
+          
+          div.card-img
+              img(src="/n3.png", alt="")
+          div.card-content
+              p "Little Steps, Big Dreams"
+              
+                 
+   section#missionsection
+      div.shit Our Sponsors
+      div#sponsor
+          img(src="/apple.png", alt="Sponsor Image", class="spimage") 
+          img(src="/net 2.png", alt="Sponsor Image", class="spimage")
+          img(src="/amazon.png", alt="Sponsor Image", class="spimage")
+          img(src="/redbull.png", alt="Sponsor Image", class="spimage")
+          img(src="/bmw.png", alt="Sponsor Image", class="spimage")
+     
+   
+   footer#footersection
+      |Copyright © 2025 NanDanceAcademy.com | All rights reserved     
+   script 
+     include ../static/index.js

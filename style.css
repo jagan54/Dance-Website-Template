@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#logo{
+    display: flex;
+    color: white;
+    margin: 0px 9px;
+    gap: 5px;
+}
+#logo img{
+    height: 42px;
+    filter: invert(1);
+    margin: -8px;
+}
+#navbar{
+    background-color: black;
+    padding: 13px 14px;
+    font-family: "Roboto Mono", monospace;
+    font-weight: 460;
+    
+}
+
+#navbar ul{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#navbar li{
+    list-style: none;
+}
+
+#navbar li a{
+    text-decoration: none;
+    padding: 24px 30px;
+    color: white;
+    
+}
+
+#introsection{
+    background: center / cover no-repeat url("/ng.jpg");
+    height: 402px;
+    background-color: blue;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Roboto Mono", monospace;
+    
+}
+
+#spondsorsection{
+    background: center / cover no-repeat url("/adult.jpg");
+    height: 509px;
+    background-color: yellow;
+    display: flex;
+    flex-direction: column;
+    font-family: "Roboto Mono", monospace;
+}
+
+#footersection{
+    height: 60px;
+    background-color: rgba(20, 19, 19, 0.692);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 1.15rem;
+     font-family: "Roboto Mono", monospace;
+     font-weight: 500;
+}
+#introsection div.set{
+padding-left: 54px;
+font-size: 1.2rem;
+}
+#introsection div.small{
+padding-left: 86px;
+font-size: 21px;
+}
+ 
+#spondsorsection div.luck{
+    padding-top: 5px;
+    font-size: 1.2rem;
+    padding-left: 8px;
+    gap: 2px;
+    font-weight: 459;
+    color: darkgray;
+    margin-left: 10px;
+}
+
+#missionsection{
+   height: 460px;
+   background-color: whitesmoke; 
+   background: center / cover no-repeat url("/pylon.jpg");   
+   flex-direction: column;
+   font-family: "Roboto Mono", monospace;
+}
+
+#missionsection div.shit{
+    padding-top: 5px;
+    font-size: 1.2rem;
+    padding-left: 8px;
+    gap: 2px;
+    font-weight: 459;
+    color: darkgray;
+    margin-left: auto;
+}
+
+#spondsorsection div.card{
+    width: 28%;
+    margin-right: 15px;
+    margin-top: 34px;
+    height: 50px;
+    padding: 44px 40px;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-img img{
+    height: 100px;
+    margin: -42px -47px;
+    filter: invert(1);
+}
+
+.card-content{
+    margin: -29px 46px;
+     font-family: "Roboto Mono", monospace;
+     color: darkgray
+    
+}
+
+#sponsor{
+    height: 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.spimage{
+    height: 98px;
+    margin: 80px 34px
+}
